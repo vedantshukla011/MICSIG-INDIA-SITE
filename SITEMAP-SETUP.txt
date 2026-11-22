@@ -5,7 +5,7 @@ Sitemap URL: https://www.micsig.in/sitemap.xml
 Alternate .co.in sitemap URL: https://www.micsig.co.in/sitemap-co-in.xml
 Robots URL: https://www.micsig.in/robots.txt
 
-The .in and .co.in sitemaps each list 83 crawlable HTML pages, including family hubs, individual model pages, trust pages, technical guides, catalogue and product-category pages. Both sitemaps include lastmod dates; update both whenever a page is added, changed, removed or moved. Whenever a crawlable page is added, removed, or moved, update both sitemap files in the same change and keep robots.txt pointing to both. Page-level canonical tags continue to prefer https://www.micsig.in.
+The .in and .co.in sitemaps each list 94 crawlable HTML pages, including family hubs, individual model pages, trust pages, technical guides, catalogue and product-category pages. Both sitemaps include lastmod dates; update both whenever a page is added, changed, removed or moved. Whenever a crawlable page is added, removed, or moved, update both sitemap files in the same change and keep robots.txt pointing to both. Page-level canonical tags continue to prefer https://www.micsig.in.
 
 Google Search Console submission
 1. In Search Console, add the Domain property micsig.in.

@@ -3,3 +3,5 @@ Allow: /
 
 Sitemap: https://www.micsig.in/sitemap.xml
 Sitemap: https://www.micsig.co.in/sitemap-co-in.xml
+Sitemap: https://www.micsig.in/sitemap-videos.xml
+Sitemap: https://www.micsig.co.in/sitemap-videos-co-in.xml

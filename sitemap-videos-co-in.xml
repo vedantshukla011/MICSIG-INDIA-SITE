@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+ xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://www.micsig.co.in/videos/cp-series/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.micsig.co.in/assets/catalog/cp.jpg</video:thumbnail_loc>
+      <video:title>Micsig CP Series AC/DC Current Probe Overview</video:title>
+      <video:description>Product overview of Micsig CP Series high-frequency AC/DC current probes. Bandwidth and current ranges vary by model. Contact VIANOVA INDUSTRIAL SOLUTIONS for Indian product enquiries.</video:description>
+      <video:content_loc>https://www.micsig.co.in/assets/videos/cp-series-product-overview.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.micsig.co.in/videos/cp2100/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.micsig.co.in/assets/catalog/cp2100.png</video:thumbnail_loc>
+      <video:title>Micsig CP2100 Low-Frequency AC/DC Current Probe Overview</video:title>
+      <video:description>Product overview of the Micsig CP2100A and CP2100B low-frequency AC/DC current probes, including 10 A and 100 A ranges and model-dependent bandwidth.</video:description>
+      <video:content_loc>https://www.micsig.co.in/assets/videos/cp2100-product-overview.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.micsig.co.in/videos/rcp-series/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.micsig.co.in/assets/catalog/rcp.png</video:thumbnail_loc>
+      <video:title>Micsig RCP Rogowski AC Current Probe Overview</video:title>
+      <video:description>Product overview of Micsig RCP Series flexible Rogowski AC current probes. Peak current, bandwidth and coil configuration vary by model.</video:description>
+      <video:content_loc>https://www.micsig.co.in/assets/videos/rcp-product-overview.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.micsig.co.in/videos/sigofit-gen2/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.micsig.co.in/assets/catalog/sigofit-gen2.png</video:thumbnail_loc>
+      <video:title>Micsig SigOFIT Gen 2 Optical-Fiber Isolated Probe Overview</video:title>
+      <video:description>Product overview of the Micsig SigOFIT Gen 2 optical-fiber isolated probe family for isolated differential voltage measurements. Bandwidth and compatible attenuator tips vary by model.</video:description>
+      <video:content_loc>https://www.micsig.co.in/assets/videos/sigofit-gen2-product-overview.mp4</video:content_loc>
+    </video:video>
+  </url>
+</urlset>
